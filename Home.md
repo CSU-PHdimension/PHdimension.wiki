@@ -8,6 +8,8 @@ This tutorial accompanies the paper "A fractal dimension for measures via persis
 
 ## Points from the Cantor set cross the interval
 
+![](https://github.com/CSU-PHdimension/PHdimension/code_samplingPoints/Sample_CantorCrossInterval.png)
+
 # Persistent homology
 
 We will be using Ripser (https://github.com/Ripser/ripser) in this tutorial. Some slides about how Ripser works are available at http://ulrich-bauer.org/ripser-talk.pdf.
