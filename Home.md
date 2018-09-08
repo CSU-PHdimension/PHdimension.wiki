@@ -8,7 +8,7 @@ This tutorial accompanies the paper "A fractal dimension for measures via persis
 
 ## Points from the Cantor set cross the interval
 
-![](https://github.com/CSU-PHdimension/PHdimension/wiki/code_samplingPoints/Sample_CantorCrossInterval.png)
+![](https://github.com/CSU-PHdimension/PHdimension/code_samplingPoints/Sample_CantorCrossInterval.png)
 
 # Persistent homology
 
